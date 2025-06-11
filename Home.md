@@ -1,1 +1,38 @@
-Welcome to the khanza-web wiki!
+# Daftar Isi
+
+ - 0.0. [Getting Started]()
+   - 0.1. [Latar Belakang]()
+   - 0.2. [Arsitektur Khanza]()
+   - 0.3. [Roadmap Khanza]()
+   - 0.4. [Buku TA]()
+   - 0.5. [Tim Contributor Khanza]()
+   - 0.6  [Daftar Referensi]()
+ 
+ - 1.0. [Setup Environment Khanza](https://github.com/ikti-its/khanza-web/wiki/1.-Setup-Environment-Khanza)
+   - 1.1. [Setup Ubuntu        ](https://github.com/ikti-its/khanza-web/wiki/1.1.-Setup-Ubuntu)
+   - 1.2. [Setup git           ](https://github.com/ikti-its/khanza-web/wiki/1.2.-Setup-git)
+   - 1.3. [Setup PHP           ](https://github.com/ikti-its/khanza-web/wiki/1.3.-Setup-PHP)
+   - 1.4. [Setup Composer      ](https://github.com/ikti-its/khanza-web/wiki/1.4.-Setup-Composer)
+   - 1.5. [Setup Golang        ](https://github.com/ikti-its/khanza-web/wiki/1.5.-Setup-Golang)
+   - 1.6. [Setup PostgreSQL    ](https://github.com/ikti-its/khanza-web/wiki/1.6.-Setup-PostgreSQL)
+   - 1.7. [Setup pgAdmin       ](https://github.com/ikti-its/khanza-web/wiki/1.7.-Setup-pgAdmin)
+   - 1.8. [Setup Kotlin        ](https://github.com/ikti-its/khanza-web/wiki/1.8.-Setup-Kotlin)
+   - 1.9. [Setup Android Studio](https://github.com/ikti-its/khanza-web/wiki/1.9.-Setup-Android-Studio) 
+   - 1.10. [Setup VSCode       ](https://github.com/ikti-its/khanza-web/wiki/1.10.-Setup-VSCode)
+   - 1.11. [Setup Postman      ](https://github.com/ikti-its/khanza-web/wiki/1.11.-Setup-Postman) 
+
+ - 2.0. [Setup Aplikasi Khanza](https://github.com/ikti-its/khanza-web/wiki/2.-Setup-Aplikasi-Khanza)
+   - 2.1. [Setup Khanza DB           ](https://github.com/ikti-its/khanza-web/wiki/2.1.-Setup-Khanza-DB)
+   - 2.2. [Setup Khanza API          ](https://github.com/ikti-its/khanza-web/wiki/2.2.-Setup-Khanza-API)
+   - 2.3. [Setup Khanza Web          ](https://github.com/ikti-its/khanza-web/wiki/2.3.-Setup-Khanza-Web)
+   - 2.4. [Setup Khanza Android      ](https://github.com/ikti-its/khanza-web/wiki/2.4.-Setup-Khanza-Android)
+   - 2.5. [Setup Khanza Panel        ](https://github.com/ikti-its/khanza-web/wiki/2.5.-Setup-Khanza-Panel)
+   - 2.6. [Setup Khanza Dashboard    ](https://github.com/ikti-its/khanza-web/wiki/2.6.-Setup-Khanza-Dashboard)
+   - 2.7. [Setup Khanza Dashboard API](https://github.com/ikti-its/khanza-web/wiki/2.7.-Setup-Khanza-Dashboard-API)
+
+ - 3.0. [Contributing]()
+   - 3.1. [License]()
+   - 3.2. [Code of Conduct]()
+   - 3.3. [Documentation]()
+   - 3.4. [Codestyle]()
+
