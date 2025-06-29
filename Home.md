@@ -1,12 +1,12 @@
 # Daftar Isi
 
- - 0.0. [Getting Started]()
-   - 0.1. [Latar Belakang]()
-   - 0.2. [Arsitektur Khanza]()
-   - 0.3. [Roadmap Khanza]()
-   - 0.4. [Buku TA]()
-   - 0.5. [Tim Contributor Khanza]()
-   - 0.6  [Daftar Referensi]()
+ - 0.0. [Pendahuluan        ](https://github.com/ikti-its/khanza-web/wiki/0.-Pendahuluan)
+   - 0.1. [Latar Belakang   ](https://github.com/ikti-its/khanza-web/wiki/0.1.-Latar-Belakang)
+   - 0.2. [Arsitektur Khanza](https://github.com/ikti-its/khanza-web/wiki/0.2.-Arsitektur-Khanza)
+   - 0.3. [Roadmap Khanza   ](https://github.com/ikti-its/khanza-web/wiki/0.3.-Roadmap-Khanza)
+   - 0.4. [Tim Developer    ](https://github.com/ikti-its/khanza-web/wiki/0.4.-Tim-Contributor-Khanza)
+   - 0.5. [Buku TA          ](https://github.com/ikti-its/khanza-web/wiki/0.5.-Buku-TA)
+   - 0.6  [Daftar Referensi ](https://github.com/ikti-its/khanza-web/wiki/0.6.-Daftar-Referensi)
  
  - 1.0. [Setup Environment Khanza](https://github.com/ikti-its/khanza-web/wiki/1.-Setup-Environment-Khanza)
    - 1.1. [Setup Ubuntu        ](https://github.com/ikti-its/khanza-web/wiki/1.1.-Setup-Ubuntu)
@@ -21,7 +21,7 @@
    - 1.10. [Setup VSCode       ](https://github.com/ikti-its/khanza-web/wiki/1.10.-Setup-VSCode)
    - 1.11. [Setup Postman      ](https://github.com/ikti-its/khanza-web/wiki/1.11.-Setup-Postman) 
 
- - 2.0. [Setup Aplikasi Khanza](https://github.com/ikti-its/khanza-web/wiki/2.-Setup-Aplikasi-Khanza)
+ - 2.0. [Setup Aplikasi Khanza       ](https://github.com/ikti-its/khanza-web/wiki/2.-Setup-Aplikasi-Khanza)
    - 2.1. [Setup Khanza DB           ](https://github.com/ikti-its/khanza-web/wiki/2.1.-Setup-Khanza-DB)
    - 2.2. [Setup Khanza API          ](https://github.com/ikti-its/khanza-web/wiki/2.2.-Setup-Khanza-API)
    - 2.3. [Setup Khanza Web          ](https://github.com/ikti-its/khanza-web/wiki/2.3.-Setup-Khanza-Web)
