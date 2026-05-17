@@ -1,7 +1,7 @@
 # Daftar Isi
 
  - 0.0. [Pendahuluan        ](0.-Pendahuluan)
-  - 0.1. [Latar Belakang    ](0.1.-Latar-Belakang)
+   - 0.1. [Latar Belakang    ](0.1.-Latar-Belakang)
    - 0.2. [Arsitektur Khanza](0.2.-Arsitektur-Sistem)
    - 0.3. [Roadmap Khanza   ](0.3.-Roadmap)
    - 0.4. [Tim Developer    ](0.4.-Tim-Developer)
@@ -15,7 +15,7 @@
    - 1.4. [Setup Composer  ](1.4.-Setup-Composer.md)
    - 1.5. [Setup PostgreSQL](1.5.-Setup-PostgreSQL.md)
    - 1.6. [Setup VSCode    ](1.6.-Setup-VSCode.md)
-   
+
  - 2.0. [Pengembangan Khanza](2.-Pengembangan-Khanza.md)
     - 2.1. [Menjalankan Khanza](2.1.-Menjalankan-Khanza.md)
  <!-- - 3.0. [Contributing]()
